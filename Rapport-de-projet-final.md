@@ -1,19 +1,19 @@
-## Rapport de projet
+## Rapport de projet 
 
-- Introduction
+## Introduction 
 
-- Descriptif de la carte 
+## Descriptif de la carte 
 
-- Mode d'emploi
+## Mode d'emploi 
 
-- Les tests et résultats
+## Les tests et résultats 
 
-- Conformité au rapport
+## Conformité au rapport 
 
-- Le planning du projet
+## Le planning du projet 
 
-- Les principaux problèmes rencontrés 
+## Les principaux problèmes rencontrés  
 
-- Les limites et améliorations du système  
+##Les limites et améliorations du système   
 
 - Conclusion
