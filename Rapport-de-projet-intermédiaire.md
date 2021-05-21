@@ -13,7 +13,7 @@ Nous allons utiliser pycharm pour développer le code
 Nous avons réussi à exécuter le code terminal.exe sur notre simulation. Les branchements sont fonctionnels. Nous devons encore réussir à utiliser les capteurs de passage permettant la simulation d’une entrée de magasin. Nous avons réussi le compin ainsi que l’afficheur 7 segments. 
 Nous avons encore des difficultés pour afficher des nombres : 10,11 sur 2 afficheurs.
 
-[schema proteus](https://github.com/Nepsylon/Electronique-digitale/blob/main/Images/Proteus_intermediaire.png)
+![schema proteus](https://github.com/Nepsylon/Electronique-digitale/blob/main/Images/Proteus_intermediaire.png)
 
 
 ## Etat d'avancement de la carte électronique 
