@@ -47,9 +47,9 @@ Problèmes d'activation de port (le B0 et le B1) avec le code C: le compteur s'i
 ## Les limites et améliorations du système   
 Bien que notre simulation soit entièrement fonctionnelle, elle n'est pas parfaite. Parmi les points à améliorer, on peut citer:  
 - l'interface Python ne peut modifier le seuil qu'avec une valeur comprise entre 0 et 9
-- les personnes actuellement dans le magasin ne sont pas affichées sur notre interface Python
-- le surplus de personnes par rapport au seuil n'est pas calculé et donc affiché  
-Dans uns second, nous n'avons pas eu l'occasion de faire toutes les soudures liées au PCB.
+- Les personnes actuellement dans le magasin ne sont pas affichées sur notre interface Python
+- Le surplus de personnes par rapport au seuil n'est pas calculé et donc affiché  
+- Nous n'avons pas eu l'occasion de faire toutes les soudures liées au PCB.
 ## Codes
 ### code C
 
@@ -212,6 +212,7 @@ La liaison entre le PIC18F458 qui exécute du C et le COM qui emploie du Python 
 La charge de travail est raisonnable et je pense qu'avec un groupe de 4 personnes, nous aurions pu finir entièrement le projet sur base de notre simulation.  
 
 - ### Simon Kinet :  
+ce projet m'a d'abord apprit énormément sur du côté humain, du respect des uns et des autres. Nous avons prit du plaisir a faire la simulation, la partie Eagle, c'est un projet réellement agréable! Je suis néanmoins déçu de ne pas avoir pu finir l'entièreté du cahier de charges, mais cela était impossible dans notre cas.
 
 ## Bibliographie
 https://www.theengineeringprojects.com/2016/01/pir-sensor-library-proteus.html  
