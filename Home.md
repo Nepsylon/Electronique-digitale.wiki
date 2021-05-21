@@ -1,1 +1,1 @@
-Welcome to the Electronique-digitale wiki!
+Bienvenu sur notre github pour le projet d'électronique digital en 2ème à l'Ephec!
