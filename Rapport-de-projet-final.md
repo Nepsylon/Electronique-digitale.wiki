@@ -212,7 +212,7 @@ La liaison entre le PIC18F458 qui exécute du C et le COM qui emploie du Python 
 La charge de travail est raisonnable et je pense qu'avec un groupe de 4 personnes, nous aurions pu finir entièrement le projet sur base de notre simulation.  
 
 - ### Simon Kinet :  
-Ce projet m'a d'abord apprit énormément sur du côté humain, du respect des uns et des autres. Nous avons prit du plaisir a faire la simulation, la partie Eagle, c'est un projet réellement agréable! Je suis néanmoins déçu de ne pas avoir pu finir l'entièreté du cahier de charges, mais cela était impossible dans notre cas.
+Ce projet m'a d'abord appris énormément sur du côté humain, du respect des uns et des autres. Nous avons pris du plaisir à faire la simulation, la partie Eagle, c'est un projet réellement agréable! Je suis néanmoins déçu de ne pas avoir pu finir l'entièreté du cahier des charges, mais cela était impossible dans notre cas.
 
 ## Bibliographie
 https://www.theengineeringprojects.com/2016/01/pir-sensor-library-proteus.html  
