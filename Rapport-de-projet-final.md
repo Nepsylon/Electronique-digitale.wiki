@@ -1,5 +1,14 @@
 ## Descriptif de la carte 
-
+- Un PIC 18F458
+- Deux PIR
+- Deux leds (rouge et verte)
+- Deux afficheurs 7 segments
+- Deux décodeurs
+- Un crystal de 20MHz
+- Trois condensateurs ( 2x 15 pF et 1x 680 nF)
+- Des résistances
+- Une entrée port COM
+- Une entrée pour l'alimentation
 ## Mode d'emploi de la carte
 
 ## Les tests et résultats 
