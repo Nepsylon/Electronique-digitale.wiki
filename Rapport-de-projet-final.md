@@ -11,7 +11,7 @@
 - Une entrée pour l'alimentation
 
 ## Mode d'emploi de la carte
-Notre PIC est alimenté de 5V,les afficheurs, les PIR et les leds y sont liées. Dans le pic se trouve le code C qui va donner des instructions par rapport aux composants cités au-dessus. Les afficheurs, les leds, le crystal sont sécurisés par des résistances et des condensateurs. Le port COM va servir à lire et écrire des données par rapport au code python.
+Notre PIC est alimenté de 5V, les afficheurs, les PIR et les leds y sont liées. Dans le pic se trouve le code C qui va donner des instructions par rapport aux composants cités au-dessus. Les afficheurs, les leds, le crystal sont sécurisés par des résistances et des condensateurs. Le port COM va servir à lire et écrire des données par rapport au code python.
 
 ## Les tests et résultats 
 Dans un premier temps, nous avons testé un compteur sur un seul afficheur 7 segments. L'étape suivante a été de brancher un décodeur 4511 et un afficheur 7 segments à cathodes communes supplémentaire pour afficher les dizaines. Ces 2 étapes ont été assez rapides à obtenir, une petite difficulté pour activer les afficheurs l'un après l'autre.  
