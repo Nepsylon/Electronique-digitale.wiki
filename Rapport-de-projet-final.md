@@ -10,7 +10,7 @@
 - Une entrée port COM
 - Une entrée pour l'alimentation
 ## Mode d'emploi de la carte
-
+Notre PIC est alimenté de 5V,les afficheurs, les PIR et les leds y sont liés. Dans le pic se trouve le code C qui va donner des instructions par rapport aux composants cités au-dessus. Les afficheurs, les leds, le crystal sont sécurisés par des résistances et des condensateurs.
 ## Les tests et résultats 
 
 ## Conformité au cahier de charges
