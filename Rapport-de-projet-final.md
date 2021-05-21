@@ -14,6 +14,6 @@
 
 ## Les principaux problèmes rencontrés  
 
-##Les limites et améliorations du système   
+## Les limites et améliorations du système   
 
-- Conclusion
+## Conclusion
