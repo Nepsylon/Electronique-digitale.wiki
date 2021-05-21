@@ -48,7 +48,7 @@ Problèmes d'activation de port (le B0 et le B1) avec le code C: le compteur s'i
 Bien que notre simulation soit entièrement fonctionnelle, elle n'est pas parfaite. Parmi les points à améliorer, on peut citer:  
 - l'interface Python ne peut modifier le seuil qu'avec une valeur comprise entre 0 et 9
 - les personnes actuellement dans le magasin ne sont pas affichées sur notre interface Python
-- le surplus de personnes par rapport au seuil n'est pas calculé et donc affiché
+- le surplus de personnes par rapport au seuil n'est pas calculé et donc affiché  
 Dans uns second, nous n'avons pas eu l'occasion de faire toutes les soudures liées au PCB.
 ## Codes
 ### code C
