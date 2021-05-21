@@ -6,10 +6,6 @@
 
 - Mode d'emploi
 
-- Schémas électroniques (logique et PCB)
-
-- Les codes C et python
-
 - Les tests et résultats
 
 - Conformité au rapport
