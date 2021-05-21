@@ -1,5 +1,3 @@
-## Introduction 
-
 ## Descriptif de la carte 
 
 ## Mode d'emploi de la carte
