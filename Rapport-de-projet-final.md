@@ -23,9 +23,6 @@ Ensuite, nous sommes passés du côté des leds qui devaient être en toggle et 
 Pour finir, le code python a été la partie la plus rapide. Nous savions que le port COM fonctionnait bien grâce à Terminal.exe. 
 Nous avons simplement dû modifier la variable de seuil grâce à un input dans l'interface Python qui communique avec notre COMPIM relié aux ports RC6 (transmetteur) et RC7 (receveur) de notre PIC.
 
-## Conformité au cahier de charges
-
-
 ## Répartition du travail
 Originellement, le travail devait être réparti entre 4 personnes, chacune ayant un domaine (ex: Eagle, soudure PCB, interface Python, code C...). Malheureusement, le départ de nos 2 autres membres nous a retardé car les tâches sur lesquelles ils étaient supposés travailler n'étaient pas commencées.       
  
@@ -52,7 +49,7 @@ Bien que notre simulation soit entièrement fonctionnelle, elle n'est pas parfai
 - l'interface Python ne peut modifier le seuil qu'avec une valeur comprise entre 0 et 9
 - les personnes actuellement dans le magasin ne sont pas affichées sur notre interface Python
 - le surplus de personnes par rapport au seuil n'est pas calculé et donc affiché
-
+Dans uns second, nous n'avons pas eu l'occasion de faire toutes les soudures liées au PCB.
 ## Codes
 ### code C
 
