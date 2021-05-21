@@ -1,18 +1,18 @@
 ###Rapport de projet
 
--Descriptif de la carte 
+- Descriptif de la carte 
 
--Mode d'emploi
+- Mode d'emploi
 
--Schémas électroniques (logique et PCB)
+- Schémas électroniques (logique et PCB)
 
--Les codes C et python
+- Les codes C et python
 
--Les tests et résultats
+- Les tests et résultats
 
--Conformité au rapport
+- Conformité au rapport
 
--Le planning du projet
+- Le planning du projet
 
 - Les principaux problèmes rencontrés 
 
