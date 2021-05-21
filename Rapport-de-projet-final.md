@@ -1,5 +1,5 @@
 ## Descriptif de la carte 
-- Un PIC
+- Un PIC 18F458
 - Deux PIR
 - Deux leds (rouge et verte)
 - Deux afficheurs 7 segments
