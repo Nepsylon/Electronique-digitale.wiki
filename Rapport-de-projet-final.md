@@ -14,7 +14,8 @@
 Notre PIC est alimenté de 5V,les afficheurs, les PIR et les leds y sont liées. Dans le pic se trouve le code C qui va donner des instructions par rapport aux composants cités au-dessus. Les afficheurs, les leds, le crystal sont sécurisés par des résistances et des condensateurs. Le port COM va servir à lire et écrire des données par rapport au code python.
 
 ## Les tests et résultats 
-Dans un premier, nous avons testé un compteur sur un seul afficheur. L'étape suivante a été de brancher un décodeur 5411 et un afficheur 7 segments supplémentaires pour affichés les dizaines.
+Dans un premier, nous avons testé un compteur sur un seul afficheur. L'étape suivante a été de brancher un décodeur 4511 et un afficheur 7 segments supplémentaires pour affichés les dizaines. Ces 2 étapes ont été assez rapide à obtenir, une petite défficulté pour activer les afficheurs l'un après l'autre. 
+Nous avons eu comme objectif suivant de faire incrémenté les afficheurs via le PIR sensor. Cette étape qui a été très, ce sera développer dans la section : les problèmes rencontrés néanmoins une fois mis correctement en place nous avons pu obtenir gain de cause.
 
 ## Conformité au cahier de charges
 
