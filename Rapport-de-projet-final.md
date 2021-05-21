@@ -50,6 +50,7 @@ Bien que notre simulation soit entièrement fonctionnelle, elle n'est pas parfai
 - Les personnes actuellement dans le magasin ne sont pas affichées sur notre interface Python
 - Le surplus de personnes par rapport au seuil n'est pas calculé et donc affiché  
 - Nous n'avons pas eu l'occasion de faire toutes les soudures liées au PCB
+- Il y a également pas de point d'entrée pour le 2 afficheurs sur le board Eagle
 ## Codes
 ### code C
 
