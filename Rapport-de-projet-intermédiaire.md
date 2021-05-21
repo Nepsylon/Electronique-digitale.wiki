@@ -17,6 +17,7 @@ Nous avons encore des difficultés pour afficher des nombres : 10,11 sur 2 affic
 ## Etat d'avancement de la carte électronique 
 Nous étions sur le point de finir la carte électronique mais les serveurs de l’Ephec ou Microsoft ont crash donc il est impossible pour nous de faire la dernière étape en ce 15/03. Nous avons un schéma qui je l’espère est juste. 
 Je vais donc rendre dès que les serveurs sont de nouveaux disponibles la carte finie.
+![schéma eagle](https://github.com/Nepsylon/Electronique-digitale/blob/main/Images/Image_eagle.png)
 
 ## Organisation du groupe
 L’organisation est catastrophique, Christopher et Simon Kinet (moi-même) sont de bons amis et donc on s’est logiquement mis ensemble pour réaliser le projet. J’ai été contacté ensuite par Thomas et Seb pour le faire également avec nous. 
