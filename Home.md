@@ -1,5 +1,7 @@
 ## Rapport de projet
 
+- Introduction
+
 - Descriptif de la carte 
 
 - Mode d'emploi
@@ -16,4 +18,6 @@
 
 - Les principaux problèmes rencontrés 
 
-- Les limites et améliorations du système 
+- Les limites et améliorations du système  
+
+- Conclusion
